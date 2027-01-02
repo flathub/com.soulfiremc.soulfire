@@ -34,18 +34,18 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/soulfiremc-com/SoulFireClient/releases/download/2.11.2/SoulFire-2.11.2-amd64.deb
-        sha256: 25ec0d3b180a39b53f8e8dd0e9c6e3b21712802591cd03e317a2773fce829451
+        url: https://github.com/soulfiremc-com/SoulFireClient/releases/download/2.11.3/SoulFire-2.11.3-amd64.deb
+        sha256: f4e6d9dd55dfeb73366df220a4dfb6e8705a6952379bd63ee7c367e94001ce86
         only-arches: [x86_64]
         dest-filename: soulfire.deb
       - type: file
-        url: https://github.com/soulfiremc-com/SoulFireClient/releases/download/2.11.2/SoulFire-2.11.2-arm64.deb
-        sha256: ab78f9db8e49cec097016d3fe57f4b7afa8ebc49227130299274e5cf9bc8825c
+        url: https://github.com/soulfiremc-com/SoulFireClient/releases/download/2.11.3/SoulFire-2.11.3-arm64.deb
+        sha256: 7a4cf6507d216130d55ec050e814845ec360540615fd0dbd38015db25f159959
         only-arches: [aarch64]
         dest-filename: soulfire.deb
       - type: file
-        url: https://raw.githubusercontent.com/soulfiremc-com/SoulFireClient/2.11.2/com.soulfiremc.soulfire.metainfo.xml
-        sha256: d9f004c9ae52293a2b950a32a76e0ca534526ed460993cca4117951755b870dd
+        url: https://raw.githubusercontent.com/soulfiremc-com/SoulFireClient/2.11.3/com.soulfiremc.soulfire.metainfo.xml
+        sha256: 33790e27d65a862774ab942ea5d44180025d390bdfb350506d1d04d1d697cda4
       - type: script
         dest-filename: soulfire
         commands:
